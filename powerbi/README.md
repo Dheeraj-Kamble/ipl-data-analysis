@@ -2,7 +2,7 @@
 
 ## Load data
 
-In Power BI Desktop, choose **Get data → Text/CSV** and load these files from `data/processed/`:
+First extract `data_bundle.zip` into the project root and move the bundled `raw/` and `processed/` folders under a `data/` directory. Then in Power BI Desktop, choose **Get data → Text/CSV** and load these files from `data/processed/`:
 
 - `matches_clean.csv`
 - `deliveries_clean.csv`
