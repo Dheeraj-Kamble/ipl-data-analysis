@@ -16,7 +16,7 @@ python src/build_dataset.py
 python src/make_visuals.py
 ```
 
-The data build writes clean fact and summary CSVs to `data/processed/`. The visualization script writes three PNG charts to `powerbi/visuals/`. Import the generated tables into Power BI Desktop and follow `powerbi/README.md` for the model, measures and report design. SQL examples are in `sql/analysis.sql`; `sql/schema.sql` is written for PostgreSQL.
+The GitHub repository stores source and processed CSVs in `data_bundle.zip` to keep the upload compact. Extract the ZIP into the project root before running the scripts; the archive contains `raw/` and `processed/` folders, so place them under `data/` (or move both extracted folders into a new `data/` directory). The data build writes clean fact and summary CSVs to `data/processed/`. The visualization script writes three PNG charts to `powerbi/visuals/`. Import the generated tables into Power BI Desktop and follow `powerbi/README.md` for the model, measures and report design. SQL examples are in `sql/analysis.sql`; `sql/schema.sql` is written for PostgreSQL.
 
 ## Project questions
 
